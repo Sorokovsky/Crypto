@@ -11,7 +11,7 @@ class Alphabet:
         return self._name
 
     @property
-    def letters(self) -> [str]:
+    def letters(self) -> list[str]:
         return self._letters
 
     @staticmethod
