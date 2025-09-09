@@ -15,9 +15,9 @@ class Alphabet:
         return self._letters
 
     @staticmethod
-    def ukrainian():
+    def ukrainian() -> 'Alphabet':
         return Alphabet("Ukrainian", "АБВГДЕЄЖЗИІЇЙКЛМНОПРСТУФХЦЧШЩЮЯ")
 
     @staticmethod
-    def english():
+    def english() -> 'Alphabet':
         return Alphabet("English", "ABCDEFGHIJKLMNOPQRSTUVWXYZ")
