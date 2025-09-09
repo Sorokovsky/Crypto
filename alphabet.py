@@ -3,16 +3,16 @@ class Alphabet:
     letters: [str]
 
     def __init__(self, name: str, letters: str):
-        self.name = name
-        self.letters = list(letters)
+        self._name = name
+        self._letters = list(letters)
 
     @property
     def name(self) -> str:
-        return self.name
+        return self._name
 
     @property
     def letters(self) -> [str]:
-        return self.letters
+        return self._letters
 
     @staticmethod
     def ukrainian():
