@@ -2,9 +2,9 @@ from alphabet import Alphabet
 
 
 def main():
-    alphabet = Alphabet.ukrainian()
-    print(alphabet.letters)
-    print(alphabet.name)
+    uk = Alphabet.ukrainian()
+    print(uk.name)
+    print(uk.letters)
 
 
 if __name__ == "__main__":
